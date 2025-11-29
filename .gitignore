@@ -1,0 +1,19 @@
+# Папки с данными и мусором
+__pycache__/
+.VSCode/
+.idea/
+venv/
+env/
+
+# Тяжелые папки проекта
+all_data/
+dataset/
+runs/
+video/
+yolov8_detection/
+
+# Стандартные веса
+yolov8s.pt
+yolo11n.pt
+*.mov
+*.mp4
